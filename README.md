@@ -22,10 +22,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/NoamNaor11/LeetCode/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/NoamNaor11/LeetCode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/NoamNaor11/LeetCode/tree/master/0242-valid-anagram) |
 ## Two Pointers
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/NoamNaor11/LeetCode/tree/master/0125-valid-palindrome) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/NoamNaor11/LeetCode/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/NoamNaor11/LeetCode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
