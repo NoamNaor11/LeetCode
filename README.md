@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/NoamNaor11/LeetCode/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/NoamNaor11/LeetCode/tree/master/0217-contains-duplicate) |
+| [0704-binary-search](https://github.com/NoamNaor11/LeetCode/tree/master/0704-binary-search) |
 ## Hash Table
 |  |
 | ------- |
@@ -37,4 +38,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/NoamNaor11/LeetCode/tree/master/0020-valid-parentheses) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/NoamNaor11/LeetCode/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
