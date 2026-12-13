@@ -24,8 +24,8 @@ class Solution:
             return False
 
         # Same structure, same value. Getting the sons final val
-        left = self.recurse(p.right, q.right)
-        right = self.recurse(p.left, q.left)
+        right = self.recurse(p.right, q.right)
+        left = self.recurse(p.left, q.left)
 
         # Boolean 'and', will return True only if both of them are 'True'.
         return  right and left
