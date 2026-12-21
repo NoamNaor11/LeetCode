@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/NoamNaor11/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/NoamNaor11/LeetCode/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/NoamNaor11/LeetCode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/NoamNaor11/LeetCode/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/NoamNaor11/LeetCode/tree/master/0704-binary-search) |
 | [0746-min-cost-climbing-stairs](https://github.com/NoamNaor11/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [1046-last-stone-weight](https://github.com/NoamNaor11/LeetCode/tree/master/1046-last-stone-weight) |
@@ -20,11 +21,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/NoamNaor11/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0217-contains-duplicate](https://github.com/NoamNaor11/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/NoamNaor11/LeetCode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/NoamNaor11/LeetCode/tree/master/0268-missing-number) |
 ## Sorting
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/NoamNaor11/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/NoamNaor11/LeetCode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/NoamNaor11/LeetCode/tree/master/0268-missing-number) |
 ## String
 |  |
 | ------- |
@@ -47,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/NoamNaor11/LeetCode/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/NoamNaor11/LeetCode/tree/master/0704-binary-search) |
 ## Dynamic Programming
 |  |
@@ -138,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/NoamNaor11/LeetCode/tree/master/0070-climbing-stairs) |
+| [0268-missing-number](https://github.com/NoamNaor11/LeetCode/tree/master/0268-missing-number) |
 ## Memoization
 |  |
 | ------- |
@@ -148,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/NoamNaor11/LeetCode/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/NoamNaor11/LeetCode/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/NoamNaor11/LeetCode/tree/master/0191-number-of-1-bits) |
+| [0268-missing-number](https://github.com/NoamNaor11/LeetCode/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/NoamNaor11/LeetCode/tree/master/0338-counting-bits) |
 ## Divide and Conquer
 |  |
