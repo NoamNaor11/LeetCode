@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/NoamNaor11/LeetCode/tree/master/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/NoamNaor11/LeetCode/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/NoamNaor11/LeetCode/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/NoamNaor11/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/NoamNaor11/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/NoamNaor11/LeetCode/tree/master/0268-missing-number) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/NoamNaor11/LeetCode/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/NoamNaor11/LeetCode/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/NoamNaor11/LeetCode/tree/master/0202-happy-number) |
 ## Stack
 |  |
 | ------- |
@@ -74,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/NoamNaor11/LeetCode/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/NoamNaor11/LeetCode/tree/master/0202-happy-number) |
 ## Tree
 |  |
 | ------- |
@@ -142,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/NoamNaor11/LeetCode/tree/master/0070-climbing-stairs) |
+| [0202-happy-number](https://github.com/NoamNaor11/LeetCode/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/NoamNaor11/LeetCode/tree/master/0268-missing-number) |
 ## Memoization
 |  |
