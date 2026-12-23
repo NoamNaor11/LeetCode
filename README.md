@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/NoamNaor11/LeetCode/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/NoamNaor11/LeetCode/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/NoamNaor11/LeetCode/tree/master/0066-plus-one) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/NoamNaor11/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/NoamNaor11/LeetCode/tree/master/0136-single-number) |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/NoamNaor11/LeetCode/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/NoamNaor11/LeetCode/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/NoamNaor11/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/NoamNaor11/LeetCode/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/NoamNaor11/LeetCode/tree/master/0217-contains-duplicate) |
@@ -27,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/NoamNaor11/LeetCode/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/NoamNaor11/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/NoamNaor11/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/NoamNaor11/LeetCode/tree/master/0268-missing-number) |
@@ -34,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/NoamNaor11/LeetCode/tree/master/0020-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/NoamNaor11/LeetCode/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/NoamNaor11/LeetCode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/NoamNaor11/LeetCode/tree/master/0242-valid-anagram) |
 ## Two Pointers
